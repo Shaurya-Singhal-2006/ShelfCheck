@@ -9,7 +9,6 @@ A mobile app that shows which stores near you have an item in stock.
 ![Status](https://img.shields.io/badge/status-planning-blue)
 ![Mobile](https://img.shields.io/badge/mobile-React%20Native-61dafb)
 ![Database](https://img.shields.io/badge/database-PostgreSQL%20%2B%20PostGIS-336791)
-![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 [Overview](#-overview) · [Features](#-features) · [App Design](#-app-design) · [Architecture](#-architecture) · [Roadmap](#-roadmap) · [Technical Docs](TECHNICAL.md)
 
@@ -65,22 +64,22 @@ ShelfCheck lets people check whether an item is available at a store near them b
 
 ```
 ┌─────────────────────────┐     ┌─────────────────────────┐
-│  📍 Near you             │     │  ← Butter               │
-│                          │     │  Within 500 m · 3 stores │
-│  🔍 Search an item...    │     │                          │
-│                          │     │  ┌────────────────────┐  │
-│  Distance                │     │  │ Sharma General     │  │
-│  (250m) [500m] (1km)     │     │  │ 🟢 Available      │  │
-│  (2km) (5km)             │     │  │ 120 m · ₹56       │  │
-│  ──●─────────────  500 m │     │  │ Updated 10 min ago│  │
-│                          │     │  └────────────────────┘  │
-│  Popular                 │     │  ┌────────────────────┐  │
-│  🧈 Butter   🥛 Milk     │     │  │ Campus Mart        │  │
-│  🍞 Bread    🥚 Eggs     │     │  │ 🟡 Low stock      │  │
-│                          │     │  │ 340 m · ₹58       │  │
-│  [Home] [Saved] [Profile]│     │  └────────────────────┘  │
+│  Near you               │     │  < Butter               │
+│                         │     │  Within 500 m, 3 stores │
+│  [ Search an item... ]  │     │                         │
+│                         │     │  ┌───────────────────┐  │
+│  Distance               │     │  │ Sharma General    │  │
+│  (250m) [500m] (1km)    │     │  │ [OK] Available    │  │
+│  (2km) (5km)            │     │  │ 120 m | ₹56       │  │
+│  ──o──────────  500 m   │     │  │ Updated 10 min ago│  │
+│                         │     │  └───────────────────┘  │
+│  Popular                │     │  ┌───────────────────┐  │
+│  Butter    Milk         │     │  │ Campus Mart       │  │
+│  Bread     Eggs         │     │  │ [LOW] Low stock   │  │
+│                         │     │  │ 340 m | ₹58       │  │
+│ [Home] [Saved] [Profile]│     │  └───────────────────┘  │
 └─────────────────────────┘     └─────────────────────────┘
-         Home                            Results
+            Home                          Results
 ```
 
 ### Stock status colours
